@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Sintu Singh
 
-<!--
-**9011168836/9011168836** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer @ CitiusTech** based in Mumbai/Thane, India. I build healthcare platforms and microservices, with an MCA background.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages & frameworks:** Java, Spring Boot, Quarkus, C#, .NET Core / ASP.NET Core
+- **Architecture & APIs:** Microservices, REST APIs
+- **Data & cloud:** SQL Server, MySQL, Microsoft Azure
+- **Domain:** Healthcare platforms
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/sintu-singh-aa010324b
+- GitHub: https://github.com/sintu-singh-dev
